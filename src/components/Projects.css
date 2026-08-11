@@ -1,0 +1,341 @@
+/* =========================
+   PROJECTS
+========================= */
+
+.projects-section {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 100vh;
+
+  padding: 100px 4.5% 120px;
+
+  background: #000;
+
+  color: #fff;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.projects-header {
+  position: relative;
+
+  margin-bottom: 68px;
+}
+
+.projects-title {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+}
+
+.projects-title h2 {
+  margin: 0;
+
+  font-size: 32px;
+
+  font-weight: 400;
+
+  color: #aaa;
+
+  letter-spacing: -1px;
+}
+
+.projects-arrow {
+  width: 36px;
+
+  height: 36px;
+
+  border: 2px solid #aaa;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #aaa;
+
+  font-size: 24px;
+
+  line-height: 1;
+
+  transition: 0.3s ease;
+}
+
+.projects-arrow:hover {
+  color: #fff;
+
+  border-color: #fff;
+
+  transform: translateY(4px);
+}
+
+
+/* LINE */
+
+.projects-header-line {
+  width: 100%;
+
+  height: 1px;
+
+  margin-top: 58px;
+
+  background: #1d1d1d;
+}
+
+
+
+/* =========================
+   PROJECT GRID
+========================= */
+
+.projects-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 12px;
+}
+
+
+/* =========================
+   PROJECT CARD
+========================= */
+
+.project-card {
+  position: relative;
+
+  height: 420px;
+
+  overflow: hidden;
+
+  border-radius: 5px;
+
+  background: #111;
+
+  cursor: pointer;
+}
+
+
+/* IMAGE */
+
+.project-image {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  filter: grayscale(100%);
+
+  transition:
+    transform 0.7s ease,
+    filter 0.7s ease;
+}
+
+
+/* HOVER IMAGE */
+
+.project-card:hover .project-image {
+  transform: scale(1.06);
+
+  filter: grayscale(0%);
+}
+
+
+/* =========================
+   OVERLAY
+========================= */
+
+.project-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.8) 0%,
+      rgba(0, 0, 0, 0.15) 55%,
+      rgba(0, 0, 0, 0) 100%
+    );
+
+  z-index: 1;
+}
+
+
+/* =========================
+   PROJECT INFO
+========================= */
+
+.project-info {
+  position: absolute;
+
+  left: 10px;
+
+  right: 10px;
+
+  bottom: 12px;
+
+  z-index: 2;
+}
+
+
+/* CATEGORY */
+
+.project-category {
+  display: block;
+
+  margin-bottom: 6px;
+
+  font-size: 13px;
+
+  color: #aaa;
+}
+
+
+/* TITLE */
+
+.project-info h3 {
+  margin: 0 0 15px;
+
+  font-size: 24px;
+
+  font-weight: 400;
+
+  color: #fff;
+
+  letter-spacing: -0.5px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.project-button {
+  width: 100%;
+
+  height: 60px;
+
+  padding: 0 24px;
+
+  border: 1px solid rgba(255, 255, 255, 0.55);
+
+  border-radius: 32px;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  backdrop-filter: blur(12px);
+
+  -webkit-backdrop-filter: blur(12px);
+
+  color: #fff;
+
+  font-family: inherit;
+
+  font-size: 16px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.project-button span {
+  font-size: 24px;
+
+  line-height: 1;
+
+  transition: transform 0.3s ease;
+}
+
+.project-button:hover {
+  background: rgba(255, 255, 255, 0.28);
+
+  border-color: #fff;
+}
+
+.project-button:hover span {
+  transform: translate(3px, -3px);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1200px) {
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+  }
+
+  .project-card {
+    height: 480px;
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+  .projects-section {
+    padding: 80px 20px 90px;
+  }
+
+  .projects-title h2 {
+    font-size: 27px;
+  }
+
+  .projects-arrow {
+    width: 32px;
+
+    height: 32px;
+
+    font-size: 20px;
+  }
+
+  .projects-header-line {
+    margin-top: 45px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .project-card {
+    height: 500px;
+  }
+
+}

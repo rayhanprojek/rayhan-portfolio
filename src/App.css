@@ -1,0 +1,555 @@
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 85px;
+
+  padding: 0 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  z-index: 100;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #bdbdbd;
+
+  font-size: 27px;
+  font-weight: 500;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.navbar-logo:hover {
+  color: #fff;
+}
+
+.logo-mark {
+  width: 27px;
+  height: 27px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+}
+
+.logo-mark span {
+  background: #bdbdbd;
+  border-radius: 6px;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+
+  color: #969696;
+}
+
+.navbar-menu > a {
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.navbar-menu > a:hover {
+  color: #fff;
+}
+
+.template-button {
+  height: 55px;
+
+  padding: 0 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  border: 1px solid #292929;
+  border-radius: 40px;
+
+  background: #101010;
+}
+
+.template-button:hover {
+  border-color: #555;
+  background: #181818;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  position: relative;
+
+  height: 100vh;
+  min-height: 700px;
+
+  overflow: hidden;
+
+  background: #000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.hero-background {
+  position: absolute;
+
+  width: 900px;
+  height: 280px;
+
+  right: -100px;
+  top: 330px;
+
+  background: #f00000;
+
+  border-radius: 50%;
+
+  transform: rotate(18deg);
+
+  filter: blur(45px);
+
+  opacity: 0.65;
+}
+
+.hero-background::before {
+  content: "";
+
+  position: absolute;
+
+  width: 700px;
+  height: 170px;
+
+  left: -300px;
+  top: 100px;
+
+  background: #e97e7e;
+
+  border-radius: 50%;
+
+  filter: blur(50px);
+
+  opacity: 0.7;
+}
+
+.hero-background::after {
+  content: "";
+
+  position: absolute;
+
+  width: 600px;
+  height: 150px;
+
+  right: 200px;
+  top: -50px;
+
+  background: #fff;
+
+  border-radius: 50%;
+
+  filter: blur(60px);
+
+  opacity: 0.5;
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+  position: relative;
+
+  z-index: 5;
+
+  text-align: center;
+
+  width: 100%;
+  max-width: 1200px;
+
+  margin-top: 20px;
+}
+
+.hero-badge {
+  width: fit-content;
+
+  margin: 0 auto 38px;
+
+  padding: 14px 21px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  border: 1px solid #292929;
+
+  border-radius: 40px;
+
+  background: rgba(15, 15, 15, 0.75);
+
+  backdrop-filter: blur(15px);
+
+  color: #d1cdcd;
+
+  font-size: 17px;
+}
+
+
+/* titik */
+
+.badge-dot {
+  width: 9px;
+  height: 9px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #fff;
+
+  box-shadow: 0 0 15px #fff;
+
+  animation: badgePulse 2s ease-in-out infinite;
+}
+
+
+/* teks typing */
+
+.typing-badge {
+  display: inline-block;
+
+  overflow: hidden;
+
+  white-space: nowrap;
+
+  width: 0;
+
+  padding-right: 3px;
+
+  border-right: 2px solid #888;
+
+  animation:
+    badgeTyping 4.9s steps(27, end) infinite,
+    badgeCursor 0.7s ease-in-out infinite;
+}
+
+
+/* typing */
+
+@keyframes badgeTyping {
+
+  20% {
+    width: 0;
+  }
+
+  65% {
+    width: 225px;
+  }
+
+  75% {
+    width: 225px;
+  }
+
+  100% {
+    width: 0;
+  }
+
+}
+
+
+/* cursor berkedip */
+
+@keyframes badgeCursor {
+
+  0%,
+  100% {
+    border-color: transparent;
+  }
+
+  50% {
+    border-color: #888;
+  }
+
+}
+
+
+/* titik berdenyut */
+
+@keyframes badgePulse {
+
+  0%,
+  100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+
+}
+
+.hero h1 {
+  margin: 0;
+
+  font-size: clamp(70px, 7vw, 110px);
+
+  font-weight: 400;
+
+  line-height: 0.98;
+
+  letter-spacing: -6px;
+
+  color: #f5f5f5;
+}
+
+.hero-content p {
+  max-width: 680px;
+
+  margin: 35px auto 32px;
+
+  color: #929292;
+
+  font-size: 18px;
+
+  line-height: 1.45;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.primary-button,
+.secondary-button {
+  height: 60px;
+
+  padding: 0 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 15px;
+
+  font-size: 19px;
+
+  transition: 0.3s;
+}
+
+.primary-button {
+  border: 2px solid #fff;
+
+  box-shadow: 0 0 18px rgba(255,255,255,0.25);
+}
+
+.primary-button:hover {
+  background: #fff;
+  color: #000;
+
+  box-shadow: 0 0 30px rgba(255,255,255,0.5);
+}
+
+.secondary-button {
+  border: 2px solid #777;
+}
+
+.secondary-button:hover {
+  border-color: #fff;
+
+  background: #fff;
+
+  color: #000;
+}
+
+
+/* =========================
+   SCROLL
+========================= */
+
+.scroll-indicator {
+  position: absolute;
+
+  z-index: 10;
+
+  bottom: 20px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 650px;
+  max-width: 75%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 24px;
+
+  color: #888;
+
+  font-size: 16px;
+}
+
+.scroll-line {
+  flex: 1;
+
+  height: 1px;
+
+  background: #222;
+}
+
+.mouse {
+  width: 20px;
+  height: 30px;
+
+  border: 2px solid #aaa;
+
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: center;
+
+  padding-top: 5px;
+}
+
+.mouse div {
+  width: 3px;
+  height: 7px;
+
+  background: #aaa;
+
+  border-radius: 5px;
+
+  animation: mouseScroll 1.5s infinite;
+}
+
+@keyframes mouseScroll {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  70% {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 900px) {
+
+  .navbar {
+    padding: 0 25px;
+  }
+
+  .navbar-menu {
+    gap: 15px;
+  }
+
+  .navbar-menu > a:not(.template-button) {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 65px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .navbar {
+    height: 70px;
+  }
+
+  .navbar-logo {
+    font-size: 22px;
+  }
+
+  .template-button {
+    height: 45px;
+
+    padding: 0 15px;
+
+    font-size: 14px;
+  }
+
+  .hero {
+    min-height: 700px;
+  }
+
+  .hero-badge {
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 52px;
+
+    letter-spacing: -3px;
+  }
+
+  .hero-content {
+    padding: 0 20px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+
+    width: 280px;
+
+    margin: auto;
+  }
+
+  .scroll-indicator {
+    width: 90%;
+
+    gap: 10px;
+
+    font-size: 11px;
+  }
+
+}
